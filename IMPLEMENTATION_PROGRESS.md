@@ -14,3 +14,9 @@
 - Confirm current vendor pricing, feature entitlements, integrations, clinic census, clinical coverage and approved policies. Motivity AI pricing remains pending. Third-party SEO scores are supplied point-in-time values, not independently verified current results or Google metrics.
 - Confirm official degree wording and employment dates before broad publication. Production readiness, privacy review and any clinical use are separate decisions.
 - The prior push attempt failed because GitHub credentials were not available in this environment. Authenticate Git for github.com and run `git push -u origin main`, then configure repository Pages to use GitHub Actions and inspect the deployment.
+## December 14 revision
+
+- Updated the career timeline to the dates Britton provided: DigitalByte and DOAS through 2022, followed by freelance web development through 2023. This corrects earlier résumé-derived dates.
+- Replaced the cover mark with the hummingbird image supplied by Britton. Removed the requested six repetitive slides; pay and role proposals now follow the operational roadmap.
+- Clarified the Motivity comparison: the vendor currently publishes $24 per learner per month for Practice Management, whereas the previous presentation described the public price as unavailable. The clinic’s actual subscription and any AI fee still need confirmation. ABA Schedules and When I Work examples show the headcount, rates and differences in scope.
+- The Teams bot and system connections are proposed concepts; no vendor integration or employee data is implied to exist. The SEO percentages remain supplied third-party, point-in-time audit scores, not Google rankings.

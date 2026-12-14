@@ -1,6 +1,6 @@
 # Limitless ABA — interactive strategy presentation
 
-A 23-slide executive presentation plus a research appendix. V2 is designed for live discussion: use the arrow keys or space, the chapter overview, direct URL hashes, or the previous / next controls. The Present button requests browser fullscreen; Escape exits it. Research opens the relevant sources and assumptions, with the earlier research retained as expandable supporting detail. Print Presentation opens the browser's landscape print dialog, using the current calculator values.
+A 17-slide executive presentation plus a research appendix. V2 is designed for live discussion: use the arrow keys or space, the chapter overview, direct URL hashes, or the previous / next controls. The Present button requests browser fullscreen; Escape exits it. Research opens the relevant sources and assumptions, with the earlier research retained as expandable supporting detail. Print Presentation opens the browser's landscape print dialog, using the current calculator values.
 
 ## Run
 
