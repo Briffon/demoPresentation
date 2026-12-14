@@ -1,0 +1,27 @@
+export type Scene={id:string;chapter:string;number:string;title:string;subtitle?:string;source?:string[]};
+export const scenes:Scene[]=[
+{id:'cover',chapter:'Introduction',number:'00',title:'Technology, Operations & Growth Strategy'},
+{id:'background',chapter:'01 / Perspective',number:'01',title:'Experience across the whole operation.',subtitle:'The perspective of a builder, a manager and a behavioral healthcare professional.',source:['resume']},
+{id:'intersection',chapter:'01 / Perspective',number:'02',title:'Different disciplines. One useful perspective.',source:['resume']},
+{id:'workflow',chapter:'02 / Clinic operations',number:'03',title:'Make the schedule easier to find—and trust.'},
+{id:'product',chapter:'03 / The prototype',number:'04',title:'A working foundation, built from the workflow.',subtitle:'Explore the current fictional-data prototype.',source:['demo']},
+{id:'coverage',chapter:'04 / Scheduling intelligence',number:'05',title:'A callout becomes a reviewable decision.',subtitle:'An illustrative coverage simulation using fictional staff.',source:['demo']},
+{id:'architecture',chapter:'04 / Scheduling intelligence',number:'06',title:'A more predictable kind of intelligence.',subtitle:'Rules and optimization do the scheduling. People retain the final decision.',source:['optimizer']},
+{id:'capabilities',chapter:'04 / Scheduling intelligence',number:'07',title:'What exists today. What comes next.',source:['demo']},
+{id:'alternatives',chapter:'05 / Decision landscape',number:'08',title:'There is more than one credible answer.',subtitle:'A fair evaluation starts with the workflow, not the preferred tool.',source:['aba','motivity','central','deputy','when']},
+{id:'comparison',chapter:'05 / Decision landscape',number:'09',title:'Compare what matters to the clinic.',subtitle:'Select a capability to compare the available evidence.',source:['aba','motivity','central','deputy','when','demo']},
+{id:'pricing',chapter:'05 / Decision landscape',number:'10',title:'Understand the full cost of a decision.',subtitle:'A point-in-time comparison, with unknowns left visible.',source:['aba','motivity','deputy','when']},
+{id:'economics',chapter:'05 / Decision landscape',number:'11',title:'Explore the economics as Limitless grows.',subtitle:'Adjust the assumptions. See when each approach makes sense.',source:['aba','motivity']},
+{id:'strategies',chapter:'06 / Three paths',number:'12',title:'The contribution is bigger than one application.'},
+{id:'systems',chapter:'07 / Connected operations',number:'13',title:'Connect the systems. Keep ownership clear.',subtitle:'Select a system to explore its potential role and constraints.'},
+{id:'teams',chapter:'07 / Connected operations',number:'14',title:'Meet employees where they already work.',subtitle:'A proposed Teams assistant could complement the selected scheduler.'},
+{id:'website',chapter:'08 / Growth',number:'15',title:'A stronger digital front door.',subtitle:'A focused website and search program can make it easier for families and candidates to find their next step.',source:['company','google','local']},
+{id:'marketing',chapter:'08 / Growth',number:'16',title:'Turn visibility into useful insight.',source:['tracking','google']},
+{id:'operations',chapter:'09 / Operations',number:'17',title:'Support people through the entire lifecycle.'},
+{id:'security',chapter:'09 / Responsible technology',number:'18',title:'Build trust into the operating model.',source:['hhs','microsoft']},
+{id:'roles',chapter:'10 / Working together',number:'19',title:'Shape the role around the work.',subtitle:'Three different scopes, with startup-friendly starting proposals.',source:['wages','admin']},
+{id:'compensation',chapter:'10 / Working together',number:'20',title:'A flexible way to begin.',subtitle:'Model a paid 13-week pilot within the current weekly schedule.',source:['dol']},
+{id:'roadmap',chapter:'11 / Implementation',number:'21',title:'A focused first 90 days.'},
+{id:'discussion',chapter:'11 / Discussion',number:'22',title:'Let’s decide where I can help most.'},
+{id:'references',chapter:'Appendix',number:'23',title:'Research, sources & assumptions.'}
+];

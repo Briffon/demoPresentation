@@ -1,3 +1,5 @@
-# Design system
+# V2 design system
 
-Charcoal `#171a18`, warm white `#f5f2e9`, and muted champagne `#c8ad76` derive from the public Limitless site without claiming to reproduce official brand assets. Playfair Display headings contrast with DM Sans body text. Editorial rules, restrained lines and spacious typography organize information; real screenshots retain their native proportions and can be opened full size. Responsive views stack the composition. Print uses white backgrounds, landscape pages, visible values and retained references.
+Near-black `#101012`, charcoal `#19191D`, warm white `#F5F3EE`, champagne `#D4B968`, and readable neutral text are inspired by the public Limitless website. Manrope headings and DM Sans supporting text establish a modern editorial hierarchy. Layouts vary between product imagery, timelines, diagrams, data visualizations, focused split views and interaction panels. Lucide icons are used sparingly. Slide transitions and value changes are restrained; reduced-motion settings suppress animation.
+
+The desktop presentation uses a persistent progress rail and full-viewport slides. Tablet and mobile reflow into scrollable content rather than shrinking text to fit. The print stylesheet uses landscape light pages, retains source references and current calculator values, and hides navigation and interactive prompts.

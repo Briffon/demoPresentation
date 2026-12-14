@@ -1,7 +1,7 @@
-# Presentation plan
+# V2 presentation plan
 
-The deck follows six chapters: professional background; clinic workflows; existing prototype; alternatives and economics; integration and growth; and a potential working arrangement. Thirty-one content slides plus a references appendix are used to preserve the requested breadth while keeping each slide focused. Individual content is in `src/content.ts`; calculators and visual components are in `src/main.tsx`.
+Twenty-three substantial live presentation slides and one reference appendix replace the original 32-page sequence. The narrative moves from Britton's career and the clinic workflow through the current prototype, scheduling intelligence, alternatives and financial scenarios, three valid implementation paths, integrations, growth, responsible technology, role options and a 90-day plan.
 
-The prototype is evidence of initiative, not an assumed purchase decision. Three strategies—vendor optimization, hybrid, and custom—are presented as legitimate choices. Clinical oversight and a separate security/production gate are explicit. All scenarios and current operational pain points are illustrative or user-reported, not verified company metrics.
+`src/v2data.ts` defines the chapter order and slide metadata. `src/V2Sections.tsx` contains interactive visualizations and scenarios. `src/V2App.tsx` provides navigation, drawers, printing and presentation state. `src/content.ts` retains the prior source claims and research details for the research drawer and appendix. `src/v2.css` defines the responsive and print design system.
 
-Open questions: current clinic census, Motivity contract and AI quote, existing Microsoft and Paylocity entitlements, actual scheduling workload, role authority, staffing coverage and official degree wording. Validate before using the financial scenarios as a budget or publishing broadly.
+The three software strategies have equal standing; no choice is presumed. Clinical decisions and production approval remain with qualified leadership. Open questions include the current census, Motivity contract and AI quote, existing licenses, scheduling workload, coverage costs, API access and official diploma wording.

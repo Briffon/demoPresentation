@@ -1,16 +1,16 @@
-# Implementation progress
+# V2 implementation progress
 
 ## Completed
 
-- Audited the empty presentation repository, candidate résumé, research dossier, current scheduling source, tests, live fictional demo and public company site.
-- Built responsive React/Vite presentation, navigation, overview, direct hash links, full-screen mode, print styling, source appendix, financial and compensation calculators, interactive Teams concept and Pages workflow.
-- Captured screenshots from the public demo and company site. Current prototype source is newer than the publicly deployed demo: the source includes a Coverage Center in progress, while the observed live build did not expose that tab. The screenshot is labeled as the public management schedule.
-- Confirmed default compensation calculation: 20 hours at $28 plus 15 at $38 gives $1,130/week, $58,760 annualized and $1,950 incremental gross over 13 weeks. Default financial comparison: $960/month vendor, $11,400 custom first year and $34,560 vs $22,200 over three years, subject to stated assumptions.
-- `npm ci`, `npm run build`, and three Playwright tests passed. Navigation, direct links, overview, changed calculator inputs and horizontal fit at 1920×1080, 1440×900, 1366×768, 768×1024 and 390×844 were checked. A 32-page landscape PDF and slide screenshots were generated locally; print references and page dimensions were inspected. The PDF captures the values selected when it is printed.
+- Reviewed V1 source, its landscape PDF and actual browser views at 1920×1080 and 1440×900. V1 used repetitive centered columns and small data labels with excessive unused space.
+- Verified the presentation `origin` is `Briffon/demoPresentation`; inspected the latest available scheduling source (`585fae2`). Re-read the résumé and research dossier. The scheduling source repository was not modified.
+- Ran an isolated local browser-only copy with fictional seed data and captured current manager, employee, coverage, ranking, preview, editor, unavailability, time-off and mobile screens at device scale factor 2. The public demo may be older than these source captures.
+- Rebuilt the website as 23 slides plus a reference appendix, with a new layout system, chapter navigation, overview, contextual research drawer, screenshot gallery and zoom, coverage simulation, ecosystem exploration, Teams concept, cost model, compensation model, standalone project estimates and 90-day roadmap. Print retains selected values and references.
+- First and second browser review passes generated website screenshots at 1920×1080, 1440×900, 1366×768, 768×1024 and 390×844. Corrected short-viewport clipping, tablet gallery overflow and a non-linear growth chart axis. The contact sheet is in `output/v2/contact-1920.jpg` (local output, ignored by Git).
+- Confirmed default 35-hour scenario: $1,130/week, $58,760 annualized, $14,690 gross over 13 weeks and $1,950 incremental wages. Default illustrative 3-year costs are $34,560 vendor versus $22,200 custom; not equivalent products. `npm run build` and the Playwright tests cover keyboard/fullscreen navigation, gallery, simulations, financial changes and viewport fit.
 
-## Remaining decisions
+## Remaining external decisions
 
-- Push was attempted, but Git cannot obtain a GitHub username or credentials in this environment (`terminal prompts disabled`). Authenticate Git for `github.com`, then run `git push -u origin main`. GitHub Pages deployment cannot be verified until the push succeeds and Pages is configured for GitHub Actions.
-- Confirm vendor quotes, feature/plan eligibility, integrations, permissions and actual company census; no quote or AI fee is assumed confirmed.
-- Confirm degree title against diploma and update older résumé dates. Review presentation visibility, particularly compensation and candidate-provided details.
-- Enable GitHub Pages with GitHub Actions in repository settings if needed. Production application approval is separate and requires company leadership and qualified specialists.
+- Confirm current vendor pricing, feature entitlements, integrations, clinic census, clinical coverage and approved policies. Motivity AI pricing remains pending. Third-party SEO scores are supplied point-in-time values, not independently verified current results or Google metrics.
+- Confirm official degree wording and employment dates before broad publication. Production readiness, privacy review and any clinical use are separate decisions.
+- The prior push attempt failed because GitHub credentials were not available in this environment. Authenticate Git for github.com and run `git push -u origin main`, then configure repository Pages to use GitHub Actions and inspect the deployment.

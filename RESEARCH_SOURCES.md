@@ -18,3 +18,7 @@ Public sources and claim descriptions are centralized in `src/content.ts` and li
 The cost calculator defaults to a historical illustrative $24 per client monthly, not a current Motivity offer. If PM is already needed, its full bundled cost is excluded; any AI add-on is independently adjustable and hypothetical. Custom costs exclude migration, replacement clinical coverage, external security review and other unknowns. The five growth points use fixed employee count and static headcount; they are sensitivity cases, not a forecast. Lean and conservative custom examples are estimates, not binding quotes. No ABA Schedules enterprise price is extrapolated.
 
 The previous third-party SEO audit was a point-in-time lead, not a Google ranking metric; the dossier does not substantiate a numeric score, so none is displayed. Re-measure before asserting results. The public prototype uses simulated authentication and browser-local fictional data. No real data should be entered.
+
+## V2 audit-score clarification
+
+The V2 user brief explicitly supplies historical third-party audit values: overall 67%, metadata 80%, page quality 75%, page structure 58%, server 61%, links 56%, external factors 3%. The original dossier did not contain substantiating measurements for a numeric score. V2 therefore displays the values as user-supplied, point-in-time third-party results, not independently verified current measurements or Google ranking metrics. Re-run a documented audit before relying on the numbers.
