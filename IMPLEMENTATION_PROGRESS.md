@@ -10,6 +10,7 @@
 
 ## Remaining decisions
 
+- Push was attempted, but Git cannot obtain a GitHub username or credentials in this environment (`terminal prompts disabled`). Authenticate Git for `github.com`, then run `git push -u origin main`. GitHub Pages deployment cannot be verified until the push succeeds and Pages is configured for GitHub Actions.
 - Confirm vendor quotes, feature/plan eligibility, integrations, permissions and actual company census; no quote or AI fee is assumed confirmed.
 - Confirm degree title against diploma and update older résumé dates. Review presentation visibility, particularly compensation and candidate-provided details.
 - Enable GitHub Pages with GitHub Actions in repository settings if needed. Production application approval is separate and requires company leadership and qualified specialists.
