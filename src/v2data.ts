@@ -8,14 +8,12 @@ export const scenes:Scene[]=[
 {id:'coverage',chapter:'04 / Scheduling intelligence',number:'05',title:'A callout becomes a reviewable decision.',subtitle:'An illustrative coverage simulation using fictional staff.',source:['demo']},
 {id:'architecture',chapter:'04 / Scheduling intelligence',number:'06',title:'A more predictable kind of intelligence.',subtitle:'Rules and optimization do the scheduling. People retain the final decision.',source:['optimizer']},
 {id:'pricing',chapter:'05 / Scheduling costs',number:'10',title:'What would each scheduling option cost?',subtitle:'An illustrative comparison for 40 clients and 35 employees.',source:['aba','motivity','deputy','when']},
-{id:'economics',chapter:'05 / Scheduling costs',number:'11',title:'What could Motivity and a custom scheduler cost over time?',subtitle:'Start with a published Motivity rate and adjust the assumptions.',source:['aba','motivity']},
-{id:'strategies',chapter:'06 / Options',number:'12',title:'The contribution is bigger than one application.'},
+{id:'economics',chapter:'05 / Scheduling costs',number:'11',title:'What could Motivity and my scheduler cost over time?',subtitle:'Compare Motivity with an illustrative separate project developed by me.',source:['aba','motivity']},
 {id:'systems',chapter:'07 / Connecting systems',number:'13',title:'How I could help connect your existing systems.',subtitle:'I can help evaluate and build approved connections around Motivity or another selected platform.'},
 {id:'teams',chapter:'07 / Connecting systems',number:'14',title:'A Teams bot for everyday employee requests.',subtitle:'A proposed assistant that can work alongside Motivity or another scheduling platform.'},
 {id:'website',chapter:'08 / Website & SEO',number:'15',title:'The website has room to improve its SEO.',subtitle:'A supplied third-party audit provides a starting point for reviewing the current site.',source:['company','google','local']},
-{id:'roadmap',chapter:'09 / First 90 days',number:'21',title:'A focused first 90 days.'},
+{id:'roadmap',chapter:'09 / First 60 days',number:'21',title:'A focused first 60 days.'},
 {id:'roles',chapter:'10 / Compensation',number:'19',title:'Shape the role around the work.',subtitle:'Three different scopes, with startup-friendly starting proposals.',source:['wages','admin']},
-{id:'compensation',chapter:'10 / Compensation',number:'20',title:'What would a 90-day pilot cost?',subtitle:'Model a paid 13-week pilot within the current weekly schedule.',source:['dol']},
 {id:'discussion',chapter:'11 / Discussion',number:'22',title:'Let’s decide where I can help most.'},
 {id:'references',chapter:'Appendix',number:'23',title:'Research, sources & assumptions.'}
 ];

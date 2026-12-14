@@ -20,3 +20,8 @@
 - Replaced the cover mark with the hummingbird image supplied by Britton. Removed the requested six repetitive slides; pay and role proposals now follow the operational roadmap.
 - Clarified the Motivity comparison: the vendor currently publishes $24 per learner per month for Practice Management, whereas the previous presentation described the public price as unavailable. The clinic’s actual subscription and any AI fee still need confirmation. ABA Schedules and When I Work examples show the headcount, rates and differences in scope.
 - The Teams bot and system connections are proposed concepts; no vendor integration or employee data is implied to exist. The SEO percentages remain supplied third-party, point-in-time audit scores, not Google rankings.
+
+## Latest revision
+
+- Changed the roadmap to 60 calendar days, approximately 129 hours at 15 hours per week, subject to the actual schedule. Removed the A/B/C slide and the 90-day compensation calculator.
+- Clarified that the $6,000 build plus $450/month is an illustrative standalone estimate for Britton to develop his existing scheduler, not an outside developer quote; employer-paid work is not separately billed absent an agreement.
