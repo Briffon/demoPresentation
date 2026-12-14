@@ -25,3 +25,8 @@
 
 - Changed the roadmap to 60 calendar days, approximately 129 hours at 15 hours per week, subject to the actual schedule. Removed the A/B/C slide and the 90-day compensation calculator.
 - Clarified that the $6,000 build plus $450/month is an illustrative standalone estimate for Britton to develop his existing scheduler, not an outside developer quote; employer-paid work is not separately billed absent an agreement.
+## Latest presentation edit
+
+- Removed the custom scheduler price from the vendor pricing slide and removed the custom-cost comparison slide.
+- Kept only the four-phase 60-day timeline, without the illustrative hours figure.
+- Replaced pay rates and project pricing on the roles slide with possible positions and selected work alongside the RBT role.
