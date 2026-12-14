@@ -1,6 +1,6 @@
 export type Slide={id:string; chapter:string; title:string; lead?:string; blocks?:[string,string][]; note?:string; kind?:string; image?:string; sources?:string[]};
 export const sources:Record<string,[string,string,string]>={
-resume:['Candidate résumé','Candidate-provided experience and education; dates need updating.',''],
+resume:['Résumé and candidate-provided experience','The résumé and Britton’s description of his Rosewill IT Director work document experience and education.',''],
 demo:['Scheduling prototype','Fictional browser-only demonstration and current source review.','https://briffon.github.io/limitless-ai-demo-pages/'],
 company:['Limitless ABA','Public website and visual identity.','https://www.limitlessabaga.com/'],
 aba:['ABA Schedules pricing','Growth: $9 per active employee and client monthly through 75 clients; enterprise is custom.','https://abaschedules.com/pricing'],

@@ -30,3 +30,7 @@
 - Removed the custom scheduler price from the vendor pricing slide and removed the custom-cost comparison slide.
 - Kept only the four-phase 60-day timeline, without the illustrative hours figure.
 - Replaced pay rates and project pricing on the roles slide with possible positions and selected work alongside the RBT role.
+## Rosewill experience update
+
+- Added Britton's user-provided Rosewill IT Director responsibilities, including website redesign, Microsoft Teams setup, grant and loan applications, fundraising and meeting coordination. No employment dates or funding results were inferred.
+- Updated the four-page printable packet to add this experience and removed numbered source markers from the work-experience section while retaining the references page.
